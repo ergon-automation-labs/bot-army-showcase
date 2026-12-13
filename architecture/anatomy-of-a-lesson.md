@@ -15,6 +15,16 @@ Standard knowledge bases store "facts" (e.g., "The API times out at 30s"). The p
 
 To solve this, we treat every lesson as a hypothesis. Every entry in the ledger must contain three components:
 
+```mermaid
+graph LR
+    C[Claim] --> E[Evidence]
+    E --> F[Falsified If]
+    F --> C
+    style C fill:#fff,stroke:#333
+    style E fill:#dfd,stroke:#333
+    style F fill:#fdd,stroke:#333
+```
+
 ### 1. The Claim
 A specific, falsifiable statement about the system.
 *Example: "The /v2/auth endpoint returns 403 for legacy users."*
@@ -28,6 +38,19 @@ This is the most critical part. It defines the exact observation that would prov
 *Example: "A legacy account successfully calls /v2/auth."*
 
 ## The Lifecycle of a Lesson
+
+```mermaid
+graph TD
+    A[Failure / Wrong Turn] --> B[Codification]
+    B --> C[Blackboard Entry]
+    C --> D[Systemic Guardrail]
+    D --> E[Avoided Failure]
+    E --> F[Reinforced Truth]
+    F --> B
+    style A fill:#f96,stroke:#333
+    style C fill:#bbf,stroke:#333
+    style E fill:#dfd,stroke:#333
+```
 
 1. **Observation:** A bot hits a "Wrong Turn" (a failure).
 2. **Codification:** The failure is recorded as a Claim with its Evidence and Falsified If criteria.
