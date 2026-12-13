@@ -32,8 +32,8 @@ This is the most critical part. It defines the exact observation that would prov
 1. **Observation:** A bot hits a "Wrong Turn" (a failure).
 2. **Codification:** The failure is recorded as a Claim with its Evidence and Falsified If criteria.
 3. **Validation:** As other bots operate, they implicitly check their actions against these claims.
-4. **Refutation:** If a bot observes the "Falsified If" condition, the claim is immediately marked as .
-5. **Sovereignty:** When a claim is consistently  and has passed audits, it becomes a "System Truth."
+4. **Refutation:** If a bot observes the "Falsified If" condition, the claim is immediately marked as `Refuted`.
+5. **Sovereignty:** When a claim is consistently `Supported` and has passed audits, it becomes a "System Truth."
 
 ## The Result: A System That Never Fails the Same Way Twice
 
